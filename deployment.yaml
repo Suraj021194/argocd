@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-gitops
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: web-gitops
+  template:
+    metadata:
+      name: web-gitops
+      labels:
+        app: web-gitops
+    spec:
+      containers:
+      - name: replicas-pod  
+        image: nginx:1.31.11
+        ports:
+        - containerPort: 80
+
+        
+      
