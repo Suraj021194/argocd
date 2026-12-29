@@ -11,11 +11,11 @@ After pushing it to git commit. Now, argocd analyse and then compare desired sta
 4.  Then using port-forward with command `kubectl port-forward svc/argocd-server -n argocd 8080:443` for argocd. 
 5.  Then open `https://localhost:8080` and login with admin user.
 6.  The created app with following detail 
-     a. Give the name: `web-gitops`
-     b. Repository URL: `https://github.com/Suraj021194/argocd`
-     c. Cluster: demo and namespace: default
-     d. Sync policy: automatic, Sync with and  without: prune
-     e. Path: .
+       a. Give the name: `web-gitops`
+       b. Repository URL: `https://github.com/Suraj021194/argocd`
+       c. Cluster: demo and namespace: default
+       d. Sync policy: automatic, Sync with and  without: prune
+       e. Path: .
 
 ## What I learned and next steps
 1. I learned that deploy an app from git to cluster and sync it.
